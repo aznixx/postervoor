@@ -291,7 +291,7 @@
                 in:fade={{ duration: 1000, delay: 1200 }}
                 class="mt-12 text-center opacity-60 text-sm"
             >
-                <p>Gegenereerd door Quotial AI • Samen tegen vooroordelen</p>
+                <p>Gemaakt door Adam</p>
             </footer>
         </div>
     {/if}
